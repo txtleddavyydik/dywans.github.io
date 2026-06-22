@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мой красивый сайт</title>
+    <style>
+        /* ===== ОБЩИЕ СТИЛИ ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        /* ===== КАРТОЧКА САЙТА ===== */
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 3rem 4rem;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 30px 60px rgba(168, 85, 247, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 60px rgba(236, 72, 153, 0.4);
+        }
+
+        /* ===== ЗАГОЛОВКИ ===== */
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid #f3e8ff;
+            padding-bottom: 1rem;
+        }
+
+        /* ===== ССЫЛКИ ===== */
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        /* ===== ВСЯ КАРТОЧКА — ССЫЛКА ===== */
+        .link-card {
+            display: block; /* Делаем карточку блочным элементом-ссылкой */
+            background: #faf5ff;
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            text-decoration: none; /* Убираем подчёркивание */
+            color: inherit; /* Наследуем цвет текста */
+            cursor: pointer;
+        }
+
+        .link-card:hover {
+            border-color: #a855f7;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(168, 85, 247, 0.3);
+        }
+
+        /* ===== ТЕКСТ ВНУТРИ КАРТОЧКИ ===== */
+        .link-card .icon-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 0.5rem auto;
+            transition: transform 0.3s ease;
+            pointer-events: none; /* Чтобы клик проходил сквозь картинку */
+        }
+
+        .link-card:hover .icon-image {
+            transform: scale(1.1);
+        }
+
+        /* ===== ГРАДИЕНТНЫЙ ТЕКСТ ===== */
+        .gradient-link {
+            background: linear-gradient(135deg, #a855f7, #ec4899) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            font-weight: 700 !important;
+            font-size: 1.3rem !important;
+            text-align: center !important;
+            display: inline-block; /* Чтобы градиент работал корректно */
+            pointer-events: none; /* Клик проходит к карточке */
+        }
+
+        /* ===== АДАПТИВНОСТЬ ===== */
+        @media (max-width: 600px) {
+            .card {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .link-card .icon-image {
+                width: 50px;
+                height: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- ЗАГОЛОВОК -->
+        <h1>🚀 Мои ссылки</h1>
+        <div class="subtitle">сайт сделан через ИИ (я сам в ахуе)</div>
+
+        <!-- ССЫЛКИ В ВИДЕ КАРТОЧЕК -->
+        <div class="links-grid">
+            <!-- Steam -->
+            <a href="https://steamcommunity.com/profiles/76561198780510254/" target="_blank" class="link-card">
+                <img src="https://i.imgur.com/Kbywqw7.jpeg" alt="Steam icon" class="icon-image" />
+                <span class="gradient-link">Steam</span>
+            </a>
+
+            <!-- FACEIT -->
+            <a href="https://www.faceit.com/ru/players/Duwans" target="_blank" class="link-card">
+                <img src="https://i.imgur.com/a8uHXEO.jpeg" alt="FACEIT icon" class="icon-image" />
+                <span class="gradient-link">FACEIT</span>
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@.picmip" target="_blank" class="link-card">
+                <img src="https://i.imgur.com/B0XBSPe.jpeg" alt="TikTok icon" class="icon-image" />
+                <span class="gradient-link">TikTok</span>
+            </a>
+
+            <!-- Telegram -->
+            <a href="https://t.me/pupue2" target="_blank" class="link-card">
+                <img src="https://i.imgur.com/tFhxqs6.jpeg" alt="Telegram icon" class="icon-image" />
+                <span class="gradient-link">Telegram</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
